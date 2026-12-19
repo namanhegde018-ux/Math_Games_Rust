@@ -21,3 +21,4 @@ When submitting a new algorithm:
 1. Keep the Rust implementation self-contained, and well-commented.
 2. Document the mathematical background, historical origin/treatise (if known), complexity, and edge cases.
 3. Add an entry to the Algorithms table above with the source filename and a brief summary.
+4. You can add **algorithmname.md** file to explain the algorithm in detail if needed.
