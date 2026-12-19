@@ -11,7 +11,7 @@ This repository prioritizes rare and historically significant algorithms over st
 **1. Magic Board**: 
 
 Constructing a magic square of n*n matrix using Narayana Pandita's Algorithm.
-Argument - magic_board
+**Argument** - magic_board
 
 ## Contributing
 
