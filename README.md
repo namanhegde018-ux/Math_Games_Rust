@@ -1,22 +1,21 @@
 # Ancient & Obscure Math Algorithms in Rust
 
-A curated collection of lesser-known, historical, and forgotten mathematical algorithms implemented in clean, standalone Rust.
+A curated collection of lesser-known, **historical, and forgotten mathematical algorithms** implemented in clean, standalone Rust.
 
 ## Focus & Scope
 
 This repository prioritizes rare and historically significant algorithms over standard textbook routines—such as classical combinatorial constructions, forgotten numerical methods, positional/astronomical procedures, and obscure algebraic or geometric techniques translated into modern Rust.
 
-## Algorithms - List
+## **Algorithms - List**
 
 **1. Magic Board**: 
 
 Constructing a magic square of n*n matrix using Narayana Pandita's Algorithm.
-
 Argument - magic_board
 
 ## Contributing
 
-Contributions are welcome, especially implementations of obscure, ancient, or historically overlooked algorithms that are rarely found in mainstream C libraries.
+Contributions are welcome, especially implementations of obscure, ancient, or historically overlooked algorithms that are rarely found in mainstream Rust libraries.
 
 When submitting a new algorithm:
 1. Keep the Rust implementation self-contained, and well-commented.
