@@ -8,13 +8,15 @@ This repository prioritizes rare and historically significant algorithms over st
 
 ## Algorithms - List
 
-1. Magic Board - Constructing a magic square of n*n matrix using Narayana Pandita's Algorithm. {argument - magic_board}
+1. **Magic Board** - 
+                Constructing a magic square of n*n matrix using Narayana Pandita's Algorithm.
+                Argument - magic_board
 
 ## Contributing
 
 Contributions are welcome, especially implementations of obscure, ancient, or historically overlooked algorithms that are rarely found in mainstream C libraries.
 
 When submitting a new algorithm:
-1. Keep the C implementation self-contained, warning-free (`-Wall -Wextra`), and well-commented.
+1. Keep the Rust implementation self-contained, and well-commented.
 2. Document the mathematical background, historical origin/treatise (if known), complexity, and edge cases.
 3. Add an entry to the Algorithms table above with the source filename and a brief summary.
